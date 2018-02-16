@@ -64,10 +64,9 @@ The Web is not for Spiders
 Java not Lava
 
 Process finished with exit code 0
-Figure 1 illustrates the screenshot of the program for this problem. 
+
+[[File:Figure 1 Lab 2.pdf|Figure 1 Lab 2]]
  
-
-
 2. With any given number n,  in any mobile, there is contact list. Create a list of contacts and then prompt the user to do the 
 following: 
 a) Display contact by name 
@@ -189,7 +188,9 @@ Process finished with exit code 0
 
 Figure 2 illustrates the screenshot of the program for this problem.  
  
-Figure 2	Screenshot Illustrating the Phone List Program 
+[[File:Figure 2 Lab 2.pdf|Figure 2 Lab 2]]
+
+
 3. Write a python program to create any one of the following management systems. You can also 
 pick one of your own.
 
@@ -348,7 +349,9 @@ The repair cost for levee 3 is: $300,000
 Process finished with exit code 0
 Figure 3 illustrates the screenshot of the program for this problem.  
  
-Figure 3	Screenshot Illustrating the Levee Inspection System Code and Results 
+[[File:Figure 3 Lab 2.pdf|Figure 3 Lab 2]]
+
+
 4. Using Numpy create random vector of size 15 having only Integers in the range 0 -20. Write a 
 program to find the most frequent item/value in the vector list. 
  
@@ -402,4 +405,4 @@ Process finished with exit code 0
 
 Figure 4 illustrates the screenshot of the program for this problem. 
  
-Figure 4	Screenshot Illustrating the Most Frequent Value in a 15 Value Random Vector
+[[File:Figure 4 lab 2.pdf|Figure 4 lab 2]]
